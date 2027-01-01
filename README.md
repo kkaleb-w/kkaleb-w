@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/panel.svg?v=7a829ec4-2" width="100%" alt="Kaleb Wright — lines of code, commits by time of day, the year in commits, languages">
+  <img src="assets/panel.svg?v=76a5cb9d-2" width="100%" alt="Kaleb Wright — lines of code, commits by time of day, the year in commits, languages">
 </p>
 
 <!-- every number is measured, not typed. refreshed daily by .github/workflows/refresh.yml -->
